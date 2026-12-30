@@ -1,0 +1,23 @@
+Original_Frunze 1280x720 data=34
+Video initialized=1
+15 capture=1 static=185 moving=187 errors=0 speed=5.17352e-09 x=260 y=1.69263 z=640 exposure=0.00769797
+135 capture=1 static=425 moving=187 errors=0 speed=0.00742487 x=260 y=0.586287 z=640 exposure=0.00773372
+Frunze-2005.png RGB MAE = 0.23449 / 255
+  sky MAE=0.133224 ref RGB=216.038,227.851,250.298 white=38.2783% run RGB=215.852,227.68,250.256 white=38.1118%
+  pavement MAE=0.133202 ref RGB=148.525,150.687,137.555 white=0% run RGB=148.398,150.573,137.396 white=0%
+  grass MAE=0.107264 ref RGB=136.074,149.364,75.6099 white=0% run RGB=135.972,149.273,75.4809 white=0%
+  leaves MAE=0.143891 ref RGB=89.1346,126.496,57.8543 white=0% run RGB=89.0462,126.423,57.716 white=0%
+  dial MAE=0.0322469 ref RGB=98.8517,99.7992,99.168 white=4.20532% run RGB=98.8259,99.7764,99.1365 white=4.20532%
+Frunze-SDK.png RGB MAE = 0 / 255
+245 capture=1 static=564 moving=187 errors=0 speed=19.7394 x=261.786 y=0.582704 z=642.648 exposure=0.00774122
+Garage_Demo_MEGA_2005-06-02 1280x720 data=5
+Video initialized=1
+15 capture=1 static=158 moving=49 errors=0 speed=4.14231 x=-42.0494 y=0.521373 z=27.3937 exposure=0.0435321
+135 capture=1 static=158 moving=49 errors=0 speed=2.78187 x=-42.7093 y=0.510223 z=25.6645 exposure=0.0486939
+MEGA-2005.png RGB MAE = 0.611671 / 255
+  floor MAE=0.824163 ref RGB=82.9053,70.4227,63.1578 white=0.160643% run RGB=82.9205,70.4375,63.167 white=0.160643%
+  lamps MAE=0.594114 ref RGB=120.351,116.629,112.31 white=10.3259% run RGB=120.379,116.666,112.352 white=10.3419%
+  hood MAE=0.218494 ref RGB=49.7121,97.289,65.4769 white=0% run RGB=49.7851,97.4,65.5596 white=0%
+  windshield MAE=0.0973024 ref RGB=46.1396,44.1068,39.3289 white=0% run RGB=46.1772,44.142,39.3542 white=0%
+MEGA-SDK.png RGB MAE = 0 / 255
+245 capture=1 static=158 moving=49 errors=0 speed=17.306 x=-42.2292 y=0.505574 z=27.5494 exposure=0.0489736

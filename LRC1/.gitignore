@@ -1,0 +1,34 @@
+# Build directories and local saves
+/build*/
+/out/
+/.vs/
+/User/
+
+# Generated files from in-source CMake runs
+/CMakeFiles/
+/Testing/
+/CMakeCache.txt
+/CTestTestfile.cmake
+/CTestCustom.cmake
+/DartConfiguration.tcl
+/cmake_install.cmake
+/install_manifest.txt
+/.ninja_*
+/build.ninja
+/Makefile
+/tools/pak_unpacker/CMakeFiles/
+/tools/pak_unpacker/cmake_install.cmake
+/tools/pak_unpacker/Makefile
+
+# Local build and debug artifacts
+*.ilk
+*.pdb
+*.log
+*.user
+*.suo
+
+# Keep both runtime bundles even with global binary exclusions.
+!/Data/
+!/Data/**
+!/LRC1_Frunze.exe
+!/LRC1_MEGA.exe
